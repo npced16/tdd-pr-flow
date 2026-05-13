@@ -1,0 +1,32 @@
+{
+  "name": "tdd-pr-flow",
+  "version": "0.1.0",
+  "description": "Claude skill enforcing TDD (RED -> GREEN -> REFACTOR) cycle, PR/CI gates, commit conventions, and dark mode/design token rules.",
+  "bin": {
+    "tdd-pr-flow": "./bin/cli.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "files": [
+    "SKILL.md",
+    "bin/",
+    "scripts/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "tdd",
+    "pr",
+    "ci",
+    "workflow"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
